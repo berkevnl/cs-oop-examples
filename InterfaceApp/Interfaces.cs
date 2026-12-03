@@ -1,11 +1,5 @@
 ﻿namespace InterfaceApp;
 
-// Karşılaştırma arayüzü
-public interface IMyComparable<T>
-{
-    int CompareTo(T other);
-}
-
 // Dolaşma arayüzü
 public interface IMyEnumerator<T>
 {
