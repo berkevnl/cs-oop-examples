@@ -10,6 +10,7 @@ This repository contains small C# projects where I practice the object-oriented 
 - `InterfaceApp` - interfaces and collections
 - `DDD` - a small example using a repository pattern and Entity Framework Core
 - `StaticApp` - a small example of static classes
+- `HospitalSystem` - a simple Hospital System example
 
 Each folder is a separate project. Run one with:
 
